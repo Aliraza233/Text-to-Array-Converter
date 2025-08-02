@@ -1,0 +1,112 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text to Array Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Text to Array Converter</h1>
+    <textarea id="textList" placeholder="Enter one item per line"></textarea>
+
+    <div class="options">
+      <label>
+        <input type="radio" name="quote" value="double" checked> Double Quotes
+      </label>
+      <label>
+        <input type="radio" name="quote" value="single"> Single Quotes
+      </label>
+        <label>
+        <input type="radio" name="quote" value="comma"> Comma
+      </label>
+    </div>
+
+    <button onclick="convert()">Convert</button>
+    <button onclick="clearAll()" class="clear-btn">Clear</button>
+
+    <h3>Converted JavaScript Array:</h3>
+    <textarea id="output" readonly></textarea>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text to Array Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Text to Array Converter</h1>
+    
+    <textarea id="textList" placeholder="Enter one item per line"></textarea>
+
+    <div class="options">
+      <label>
+        <input type="radio" name="quote" value="double" checked> Double Quotes
+      </label>
+      <label>
+        <input type="radio" name="quote" value="single"> Single Quotes
+      </label>
+    </div>
+
+    <button onclick="convert()">Convert</button>
+    <button onclick="clearAll()" class="clear-btn">Clear</button>
+
+    <h3>JavaScript Array Output:</h3>
+    <textarea id="arrayOutput" readonly></textarea>
+
+    <h3>Comma Delimited Output:</h3>
+    <textarea id="commaOutput" readonly></textarea>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text to Array Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Text to Array Converter</h1>
+
+    <textarea id="textList" placeholder="Enter one item per line"></textarea>
+
+    <div class="options">
+      <label>
+        <input type="radio" name="quote" value="double" checked> Double Quotes
+      </label>
+      <label>
+        <input type="radio" name="quote" value="single"> Single Quotes
+      </label>
+    </div>
+
+    <button onclick="convert()">Convert</button>
+    <button onclick="clearAll()" class="clear-btn">Clear</button>
+
+    <h3>JavaScript Array Output:</h3>
+    <textarea id="arrayOutput" readonly></textarea>
+    <button onclick="copyText('arrayOutput')">Copy</button>
+
+    <h3>Comma Delimited Output:</h3>
+    <textarea id="commaOutput" readonly></textarea>
+    <button onclick="copyText('commaOutput')">Copy</button>
+
+    <p id="copiedMessage" class="copied-msg">Copied to clipboard!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
